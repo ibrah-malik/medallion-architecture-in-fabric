@@ -6,7 +6,7 @@ An end-to-end implementation of the **medallion (bronze → silver → gold) arc
 
 ## Proof of completion
 
-![Lab completion screenshot](screenshots/lab-completion.png)
+![Lab completion screenshot](screenshots/lab-completion.png.png)
 
 ## Architecture
 
