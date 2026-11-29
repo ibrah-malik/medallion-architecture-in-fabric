@@ -100,10 +100,9 @@ Every gold table is loaded with a Delta `merge`, so the notebooks can be re-run 
 ├── screenshots/
 │   └── lab-completion.png
 ├── notebooks/
-│   ├── Transform data for Silver.ipynb
-│   └── Transform data for Gold.ipynb
-└── sql/
-    └── silver-exploration.sql
+    ├── Transform data for Silver.ipynb
+    └── Transform data for Gold.ipynb
+
 ```
 
 ## Credits
