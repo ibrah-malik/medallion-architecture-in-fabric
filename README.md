@@ -30,12 +30,6 @@ Raw CSVs (2019–2021)
  Semantic model "Sales_Gold" → Power BI reports
 ```
 
-## Tech stack
-
-- Microsoft Fabric (Lakehouse, Notebooks, SQL analytics endpoint, semantic model)
-- PySpark and Spark DataFrames
-- Delta Lake (`DeltaTable.createIfNotExists`, `merge`)
-- T-SQL
 
 ## What I built
 
